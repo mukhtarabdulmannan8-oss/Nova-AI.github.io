@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Nova AI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <aside class="sidebar">
+        <div class="brand">
+            <span class="logo">N</span><b>Nova AI</b>
+        </div>
+        <button id="newChat" class="new-chat">＋ New chat</button>
+        <div id="chatList" class="chat-list"></div>
+        <div class="side-bottom">
+            <button id="clearAll">Clear conversations</button>
+        </div>
+    </aside>
+
+    <main class="main">
+        <header>
+            <button id="menu" class="icon-btn">☰</button>
+            <div>
+                <h1>Nova AI</h1>
+                <small>Powered by an AI model</small>
+            </div>
+            <label class="web-toggle">
+                <input id="webToggle" type="checkbox"> Web search
+            </label>
+        </header>
+
+        <section id="chat" class="chat"></section>
+
+        <div class="suggestions">
+            <button>Explain a difficult topic</button>
+            <button>Help me write code</button>
+            <button>Help with my project</button>
+            <button>Solve this step by step</button>
+        </div>
+
+        <form id="composer" class="composer">
+            <textarea id="input" rows="1" placeholder="Message Nova AI..."></textarea>
+            <button id="send" type="submit">➤</button>
+        </form>
+        <p class="notice">
+            Nova can make mistakes. Check important information.
+        </p>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
